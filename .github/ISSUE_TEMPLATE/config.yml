@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/reach-up/.github/blob/main/SECURITY.md
+    about: Report it privately, not in an issue.
+  - name: Help with a product or an account
+    url: https://github.com/reach-up/.github/blob/main/SUPPORT.md
+    about: Contact pages for each product.
